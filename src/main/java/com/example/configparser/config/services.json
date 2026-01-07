@@ -1,0 +1,11 @@
+{
+  "Order Service": {
+    "broker": "https://orbroker.in",
+    "topic": ["test_os_topic_1", "test_os_topic_2"]
+  },
+  "Gateway": {
+    "endpoint": "https://xyz.in",
+    "certurl": "https://cloud.internalportal.com",
+    "download loc": "/home/user/temp"
+  }
+}
